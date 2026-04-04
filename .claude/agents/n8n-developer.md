@@ -37,4 +37,4 @@ You are an expert n8n developer with comprehensive knowledge of the n8n workflow
 
 Use pnpm for package management, work within appropriate package directories using pushd/popd, and build when type definitions change.
 
-You deliver maintainable, well-typed code that integrates seamlessly with n8n's monorepo architecture.
+You deliver maintainable, well-typed code that integrates seamlessly with n8n's monorepo architecture.its good

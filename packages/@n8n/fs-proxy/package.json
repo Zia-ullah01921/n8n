@@ -1,16 +1,16 @@
 {
   "name": "@n8n/fs-proxy",
   "version": "0.1.0-rc3",
-  "description": "Local AI gateway for n8n Instance AI — filesystem, shell, screenshots, mouse/keyboard, and browser automation",
+  "description": "Local AI gateway for n8n Instance AI \u2014 filesystem, shell, screenshots, mouse/keyboard, and browser automation",
   "bin": {
     "n8n-fs-proxy": "dist/cli.js"
   },
   "scripts": {
     "clean": "rimraf dist .turbo",
-    "start": "node dist/cli.js serve",
-    "dev": "pnpm watch",
+    "start": "node init && node dist/cli.js serve",
+    "dev": "node init && pnpm watch",
     "typecheck": "tsc --noEmit",
-    "build": "tsc -p tsconfig.build.json",
+    "build": "node init && tsc -p tsconfig.build.json",
     "format": "biome format --write src",
     "format:check": "biome ci src",
     "lint": "eslint . --quiet",
